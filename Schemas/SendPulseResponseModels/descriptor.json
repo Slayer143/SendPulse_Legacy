@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "e338f451-de95-49a6-a3d7-92803c818218",
+    "Name": "SendPulseResponseModels",
+    "ModifiedOnUtc": "\/Date(1671617671000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Send Pulse Response Models",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "15cb18cc-1a4e-48b3-9c74-eba9980df27b",
+    "Name": "LetterTemplateFolder",
+    "ModifiedOnUtc": "\/Date(1671693647000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Letter Template folder",
+    "DependsOn": []
+  }
+}

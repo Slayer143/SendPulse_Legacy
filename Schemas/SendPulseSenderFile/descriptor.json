@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "ec1a5311-291e-433f-9ff3-2dd3492cc871",
+    "Name": "SendPulseSenderFile",
+    "ModifiedOnUtc": "\/Date(1675149988000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Send Pulse Sender attachment",
+    "DependsOn": []
+  }
+}

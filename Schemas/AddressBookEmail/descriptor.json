@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "c150ac7d-572b-4f6d-9207-3631f4349adc",
+    "Name": "AddressBookEmail",
+    "ModifiedOnUtc": "\/Date(1675845920000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Book Email",
+    "DependsOn": []
+  }
+}

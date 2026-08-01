@@ -1,0 +1,11 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Email Marketing&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Email Marketing" />
+			<Item Name="LocalizableStrings.CreateEmailNewsletterButtonCaption.Value" Value="Create on SendPulse" />
+			<Item Name="LocalizableStrings.GetAllEmailNewslettersCaption.Value" Value="Get Email Newsletters" />
+		</Items>
+	</Group>
+</Resources>

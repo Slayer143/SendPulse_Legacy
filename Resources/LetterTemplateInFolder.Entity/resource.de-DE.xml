@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Briefvorlage im Ordner" />
+			<Item Name="Columns.Folder.Caption" Value="Briefvorlage Ordner" />
+			<Item Name="Columns.LetterTemplate.Caption" Value="Briefvorlage" />
+		</Items>
+	</Group>
+</Resources>

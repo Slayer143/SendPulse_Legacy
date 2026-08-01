@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Letter Template section record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Letter Template" />
+			<Item Name="Columns.Tag.Caption" Value="Letter Template section tag" />
+		</Items>
+	</Group>
+</Resources>

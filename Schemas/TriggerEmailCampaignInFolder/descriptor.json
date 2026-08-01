@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "267f4ef3-7f4b-49b2-8ef9-e7deb84570e0",
+    "Name": "TriggerEmailCampaignInFolder",
+    "ModifiedOnUtc": "\/Date(1675242173000)\/",
+    "Parent": {
+      "UId": "4f63bafb-e9e7-4082-b92e-66b97c14017c",
+      "Name": "BaseItemInFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Trigger Email Campaign in Folder",
+    "DependsOn": []
+  }
+}

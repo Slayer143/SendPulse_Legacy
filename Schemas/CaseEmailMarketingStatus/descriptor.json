@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "6c9a394d-7033-41bc-af2d-ed2427258dd5",
+    "Name": "CaseEmailMarketingStatus",
+    "ModifiedOnUtc": "\/Date(1679391455000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Case For Section Email Marketing",
+    "DependsOn": []
+  }
+}

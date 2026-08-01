@@ -1,0 +1,35 @@
+﻿{
+  "Descriptor": {
+    "UId": "4e4b6967-e1ed-a55d-262c-8f13ec6be7a8",
+    "Name": "CreatioSendPulseIntegration",
+    "ModifiedOnUtc": "\/Date(1671530836000)\/",
+    "Maintainer": "Customer",
+    "DependsOn": [
+      {
+        "UId": "516f7ad2-afe0-4d38-bdc6-9e3e15a172ef",
+        "PackageVersion": "7.8.0",
+        "Name": "BaseProcessDesigner"
+      },
+      {
+        "UId": "5be3998b-c5c3-42bb-a01c-2e4149059a97",
+        "PackageVersion": "7.8.0",
+        "Name": "Base"
+      },
+      {
+        "UId": "6f46362b-0d60-47d7-b211-fc5e4117aecb",
+        "PackageVersion": "7.8.0",
+        "Name": "ProcessDesigner"
+      },
+      {
+        "UId": "77e888d2-c4a4-45ce-a906-ac00adb364a2",
+        "PackageVersion": "7.8.0",
+        "Name": "Translation"
+      },
+      {
+        "UId": "a7d9c356-450c-46d7-bc85-72dca4e280ba",
+        "PackageVersion": "7.8.0",
+        "Name": "NUI"
+      }
+    ]
+  }
+}

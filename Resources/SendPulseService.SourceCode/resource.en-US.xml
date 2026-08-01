@@ -1,0 +1,49 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Send Pulse Service" />
+			<Item Name="LocalizableStrings.AcceptanceErrorResponse.Value" Value="Error sending confirmation" />
+			<Item Name="LocalizableStrings.ActivationCodeTimeoutErrorResponse.Value" Value="An activation code has been sent. You should wait 15 minutes before trying again" />
+			<Item Name="LocalizableStrings.AddressBookAlreadyExistsErrorResponse.Value" Value="An address book with the specified name already exists" />
+			<Item Name="LocalizableStrings.AddressBookNotFoundErrorResponse.Value" Value="Address book not found" />
+			<Item Name="LocalizableStrings.CampaignNotFoundErrorResponse.Value" Value="Campaign not found. It may have already been sent" />
+			<Item Name="LocalizableStrings.CompaniesLimitErrorResponse.Value" Value="API campaign limit (5 per hour) exceeded" />
+			<Item Name="LocalizableStrings.CompanyNotFoundErrorResponse.Value" Value="Campaign not found" />
+			<Item Name="LocalizableStrings.CooldownErrorResponse.Value" Value="You should wait 15 minutes before trying to send to this address book again" />
+			<Item Name="LocalizableStrings.DataErrorResponse.Value" Value="Missing data" />
+			<Item Name="LocalizableStrings.DateFormatErrorResponse.Value" Value="Invalid date format. Must be in the format Y-m-d H:i:s and cannot be less than the current date" />
+			<Item Name="LocalizableStrings.EmailAddressDoesNotExistsErrorResponse.Value" Value="The specified sender does not exist" />
+			<Item Name="LocalizableStrings.EmailAddressIsInBlacklistErrorResponse.Value" Value="Email address found in blacklist" />
+			<Item Name="LocalizableStrings.EmailAddressIsNotPovidedErrorResponse.Value" Value="Email address not specified" />
+			<Item Name="LocalizableStrings.EmailAddressIsUsedErrorResponse.Value" Value="The selected email address is already taken" />
+			<Item Name="LocalizableStrings.EmailAlreadyExistsErrorResponse.Value" Value="This email address already exists" />
+			<Item Name="LocalizableStrings.EmailContentErrorResponse.Value" Value="Missing email content" />
+			<Item Name="LocalizableStrings.EmailErrorResponse.Value" Value="Sender's e-mail address is missing" />
+			<Item Name="LocalizableStrings.EmailIdErrorResponse.Value" Value="Email address with given ID value not found" />
+			<Item Name="LocalizableStrings.EmailNotFoundErrorResponse.Value" Value="Email address not found" />
+			<Item Name="LocalizableStrings.EmailOrAddressNotFoundErrorResponse.Value" Value="Missing email address or sender name" />
+			<Item Name="LocalizableStrings.EmailTypeErrorResponse.Value" Value="Invalid email address type. It is not recommended to use accounts of free mail services." />
+			<Item Name="LocalizableStrings.EmailWritingErrorResponse.Value" Value="Error in email address" />
+			<Item Name="LocalizableStrings.EmptyAddressBookErrorResponse.Value" Value="Address book is empty" />
+			<Item Name="LocalizableStrings.MailServicesUsingErrorResponse.Value" Value="Please do not use free mail services" />
+			<Item Name="LocalizableStrings.NoActivationCodeErrorResponse.Value" Value="Missing activation code" />
+			<Item Name="LocalizableStrings.NoAddressBookIdErrorResponse.Value" Value="Address book ID not specified" />
+			<Item Name="LocalizableStrings.NoAddressBookNameErrorResponse.Value" Value="Missing address book name" />
+			<Item Name="LocalizableStrings.NoEmailOnActivationErrorResponse.Value" Value="There is no specified email address on activation" />
+			<Item Name="LocalizableStrings.NoEmailsInAddressBookErrorResponse.Value" Value="Missing email addresses in address book" />
+			<Item Name="LocalizableStrings.NoMailContentErrorResponse.Value" Value="Missing email content" />
+			<Item Name="LocalizableStrings.NoMailSubjectErrorResponse.Value" Value="Email subject not specified" />
+			<Item Name="LocalizableStrings.NoSenderNameErrorResponse.Value" Value="Sender name not specified" />
+			<Item Name="LocalizableStrings.PaymentErrorResponse.Value" Value="Insufficient funds on the account" />
+			<Item Name="LocalizableStrings.RecipientsErrorResponse.Value" Value="Recipients not specified" />
+			<Item Name="LocalizableStrings.RequestsTimeoutErrorResponse.Value" Value="More than 10 requests per second" />
+			<Item Name="LocalizableStrings.SenderNotFOundErrorResponse.Value" Value="Sender not found" />
+			<Item Name="LocalizableStrings.SMTPUserErrorResponse.Value" Value="There is no such SMTP user. You need to create an account in the SMTP service" />
+			<Item Name="LocalizableStrings.SuccesResponse.Value" Value="Operation finished with success" />
+			<Item Name="LocalizableStrings.UnsupportedActionErrorResponse.Value" Value="Invalid action" />
+			<Item Name="LocalizableStrings.UserEmailAddressIsNotProvidedErrorResponse.Value" Value="Sender email address not specified" />
+			<Item Name="LocalizableStrings.UserEmailLimitsErrorResponse.Value" Value="The limit of the available number of sender addresses has been reached" />
+		</Items>
+	</Group>
+</Resources>

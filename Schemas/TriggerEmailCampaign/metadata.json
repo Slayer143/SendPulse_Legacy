@@ -1,0 +1,253 @@
+= MetaData.Schema.UId "0f859d74-45f8-4d71-b20a-9f796e1d8020"
+= MetaData.Schema.A2 "TriggerEmailCampaign"
+= MetaData.Schema.A5 "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+= MetaData.Schema.B6 "4e4b6967-e1ed-a55d-262c-8f13ec6be7a8"
+= MetaData.Schema.B8 "8.0.4.1870"
+= MetaData.Schema.EG1.UId "78d4fcc0-45d9-4bed-8335-3cb9bf4617b5"
+= MetaData.Schema.EG1.A2 "Entity_4b5d04fEventsProcess"
+= MetaData.Schema.EG1.A5 "cc210e91-f0af-4b28-9490-35e03bb9c08e"
++ MetaData.Schema.EG1.B8 "8.0.4.1870"
+= MetaData.Schema.EG1.BK8 "7bb7d6a5-e7a3-4837-83bc-7f785d688165"
+= MetaData.Schema.EG1.BK37.A3 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK37.A4 "bb4d6607-026b-4b27-b640-8f5c77c1e89d"
+= MetaData.Schema.EG1.BK4.["08594d74-60b0-45ce-bf17-bac1a8b127f7"].CK2.["496d4a3c-b644-4a65-b0ed-2534d9236da5"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["90027ac8-c9c3-4d21-a4f9-da1cde752cd1"].CK2.["d8b8410f-5c8a-4ddc-8fc2-353483452aed"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["5f3bfbbe-1820-44ca-92f1-6f993169b2dd"].CK2.["d7c806b7-a29b-4ce5-9167-b3319472e772"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["dbf48103-dcf6-4f53-a052-d727a95ea0b4"].CK2.["933bf2fc-d052-40c8-a3e0-bf60049da5d8"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["f0646c74-f291-474f-9a10-143ee868f1c9"].CK2.["b3d5b61f-7afe-48b5-a8cc-40317ea9c428"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
+= MetaData.Schema.EG1.BK4.["8140d7e7-fb91-4999-8347-543345440efb"].CK2.["c803a450-c8dc-47a4-b704-7125c23db317"].BL7 "53818048-7868-48f6-ada0-0ebaa65af628"
++ MetaData.Schema.EG1.Labels []
++ MetaData.Schema.D15 true
++ MetaData.Schema.D17 true
+= MetaData.Schema.D8 "1bab9dcf-17d5-49f8-9536-8e0064f1dce0"
++ MetaData.Schema.D29 "null"
++ MetaData.Schema.D30 "null"
++ MetaData.Schema.D31 "null"
++ MetaData.Schema.D4 "70d38feb-74a6-4a86-0426-7b91871019b9"
++ MetaData.Schema.D2 {
+  "UId": "1fc9cfdc-9a5d-2729-8998-9c39bb219e9c",
+  "A2": "ChangedOn",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "7c3fb459-fc3d-206d-edf3-da34fe66a6be",
+  "A2": "CreatedOn",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "093cfc54-10c1-6d80-9bd0-ef6a2b9c1d40",
+  "A2": "TaskLanguage",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "325a73b8-0f47-44a0-8412-7606f78003ac"
+}
++ MetaData.Schema.D2 {
+  "UId": "e1a9a738-91ce-c694-5a08-0ab7e572581a",
+  "A2": "UTMMedium",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "883a1e3a-796f-d919-a690-4624d3211231",
+  "A2": "UTMSource",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "0e3c78b1-a1bd-6ac3-0d80-62ad51e63fa2",
+  "A2": "UTMCampaign",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "ea6a803e-f89d-9a94-6909-9af1f5b67150",
+  "A2": "UTMContent",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "17932b34-b14d-2d84-7b61-bb1089cd311e",
+  "A2": "UTMTerm",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "c727f6da-241a-c173-4c15-30d925146351",
+  "A2": "SentTimeMinute",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "325a73b8-0f47-44a0-8412-7606f78003ac"
+}
++ MetaData.Schema.D2 {
+  "UId": "bda1520b-182f-8e35-3aa1-16387e845835",
+  "A2": "SentTimeHour",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "325a73b8-0f47-44a0-8412-7606f78003ac"
+}
++ MetaData.Schema.D2 {
+  "UId": "b208a13e-a7a2-4a8a-b31e-0eda88b3bd07",
+  "A2": "SenderName",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "f7c2c738-c410-9eef-e943-37f098d299c4",
+  "A2": "SenderEmail",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "c4a7c00d-afe4-f9a4-641a-bcba493e6b5f",
+  "A2": "AutomationName",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "70d38feb-74a6-4a86-0426-7b91871019b9",
+  "A2": "Name",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd",
+  "E2": 1
+}
++ MetaData.Schema.D2 {
+  "UId": "304a1b28-7b0f-f115-2512-d8a04813f619",
+  "A2": "Id",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "a717e7c5-c845-0071-fb41-57ea343cc1cf",
+  "A2": "TriggerEmailCampaignStatus",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "b295071f-7ea9-4e62-8d1a-919bf3732ff2",
+  "S4": "da3ae3a7-c437-442d-bf26-1ccbd82cfade",
+  "E6": true,
+  "E17": "TriggerEmailCampaignStatusId",
+  "E18": "TriggerEmailCampaignStatusName"
+}
++ MetaData.Schema.D2 {
+  "UId": "9b3bdac2-2aa2-e634-72d8-74cfae206d3c",
+  "A2": "EmailSendMessageTitle",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "ddb3a1ee-07e8-4d62-b7a9-d0e618b00fbd"
+}
++ MetaData.Schema.D2 {
+  "UId": "8a318127-ffa2-9ccc-8d09-9e75fdb127ea",
+  "A2": "EmailConversionsCount",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "f3cbec80-394d-483d-e5a4-ec43cb3eb82a",
+  "A2": "EmailSendMessagesCount",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "0a9f948a-aa85-6117-b76b-06f47e99583f",
+  "A2": "EmailEndsCount",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "37bfc962-49c2-9d35-c807-ee3c06f56d70",
+  "A2": "EmailsInQueueCount",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "7192bd35-3fec-bfc4-90d7-573fb16a9758",
+  "A2": "EmailStartsCount",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "23fa9d44-ab68-6213-40d5-f228ce89308f",
+  "A2": "SenderId",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "96c16f07-52ea-372a-3e6d-3789ae0d3b28",
+  "A2": "AddressBookId",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "6b6b74e2-820d-490e-a017-2b73d4ccf2b0"
+}
++ MetaData.Schema.D2 {
+  "UId": "ea7c6fed-10fd-4b5b-8694-b6fcaa650291",
+  "A2": "Notes",
+  "A3": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A4": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+  "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+  "S2": "c0f04627-4620-4bc0-84e5-9419dc8516b1",
+  "E5": false
+}
+~ MetaData.Schema.D2 ["ae0e45ca-c495-4fe7-a39d-3ab7278e1617","e80190a5-03b2-4095-90f7-a193a960adee","ebf6bb93-8aa6-4a01-900d-c6ea67affe21","9928edec-4272-425a-93bb-48743fee4b04","3015559e-cbc6-406a-88af-07f7930be832","3fabd836-6a53-4d8d-9069-6df88d9dae1e","1fc9cfdc-9a5d-2729-8998-9c39bb219e9c","7c3fb459-fc3d-206d-edf3-da34fe66a6be","093cfc54-10c1-6d80-9bd0-ef6a2b9c1d40","e1a9a738-91ce-c694-5a08-0ab7e572581a","883a1e3a-796f-d919-a690-4624d3211231","0e3c78b1-a1bd-6ac3-0d80-62ad51e63fa2","ea6a803e-f89d-9a94-6909-9af1f5b67150","17932b34-b14d-2d84-7b61-bb1089cd311e","c727f6da-241a-c173-4c15-30d925146351","bda1520b-182f-8e35-3aa1-16387e845835","b208a13e-a7a2-4a8a-b31e-0eda88b3bd07","f7c2c738-c410-9eef-e943-37f098d299c4","c4a7c00d-afe4-f9a4-641a-bcba493e6b5f","70d38feb-74a6-4a86-0426-7b91871019b9","304a1b28-7b0f-f115-2512-d8a04813f619","a717e7c5-c845-0071-fb41-57ea343cc1cf","9b3bdac2-2aa2-e634-72d8-74cfae206d3c","8a318127-ffa2-9ccc-8d09-9e75fdb127ea","f3cbec80-394d-483d-e5a4-ec43cb3eb82a","0a9f948a-aa85-6117-b76b-06f47e99583f","37bfc962-49c2-9d35-c807-ee3c06f56d70","7192bd35-3fec-bfc4-90d7-573fb16a9758","23fa9d44-ab68-6213-40d5-f228ce89308f","96c16f07-52ea-372a-3e6d-3789ae0d3b28","ea7c6fed-10fd-4b5b-8694-b6fcaa650291"]
+= MetaData.Schema.D20.A2 "TriggerEmailCampaignEvents"
+- MetaData.Schema.EG1.B6
+- MetaData.Schema.EG1.BK29
+- MetaData.Schema.EG1.BK30
+- MetaData.Schema.D1
+- MetaData.Schema.D20.A5
+- MetaData.Schema.D20.FA4
+- MetaData.Schema.D20.FA5
+- MetaData.Schema.D20.FA6
+- MetaData.Schema.D20.FA7
+- MetaData.Schema.D20.FA11
+- MetaData.Schema.D20.FA12
+- MetaData.Schema.D20.FA15
++ MetaData.Schema.B7 false
++ MetaData.Schema.D2.["ae0e45ca-c495-4fe7-a39d-3ab7278e1617"].E16 false
++ MetaData.Schema.D2.["e80190a5-03b2-4095-90f7-a193a960adee"].E16 false
++ MetaData.Schema.D2.["ebf6bb93-8aa6-4a01-900d-c6ea67affe21"].E16 false
++ MetaData.Schema.D2.["9928edec-4272-425a-93bb-48743fee4b04"].E16 false
++ MetaData.Schema.D2.["3015559e-cbc6-406a-88af-07f7930be832"].E16 false
++ MetaData.Schema.D2.["3fabd836-6a53-4d8d-9069-6df88d9dae1e"].E16 false

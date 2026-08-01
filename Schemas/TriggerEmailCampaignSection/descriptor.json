@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "6072dbca-f5eb-4f63-a7a6-cd8c48ef19c5",
+    "Name": "TriggerEmailCampaignSection",
+    "ModifiedOnUtc": "\/Date(1675248884000)\/",
+    "Parent": {
+      "UId": "7912fb69-4fee-429f-8b23-93943c35d66d",
+      "Name": "BaseSectionV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Section schema: \"Trigger Email Campaigns\""
+  }
+}

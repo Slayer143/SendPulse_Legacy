@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "a8701e02-9b1a-4f52-887b-6c99c0dd76e8",
+    "Name": "EmailNewsletter",
+    "ModifiedOnUtc": "\/Date(1680369627000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email Marketing"
+  }
+}

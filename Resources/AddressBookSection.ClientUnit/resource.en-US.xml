@@ -1,0 +1,13 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Address Books&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Address Books" />
+			<Item Name="LocalizableStrings.CreateAddressBookButtonCaption.Value" Value="Create book on SendPulse " />
+			<Item Name="LocalizableStrings.GetAddressBooksCaption.Value" Value="Get Address Books" />
+			<Item Name="LocalizableStrings.UpdateAddressBookButtonCaption.Value" Value="Download book information " />
+			<Item Name="LocalizableStrings.UpdateAddressBookNameButtonCaption.Value" Value="Set book name on SendPulse " />
+		</Items>
+	</Group>
+</Resources>

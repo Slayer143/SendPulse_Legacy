@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "57e40633-119e-4179-9ef5-b182ff9c54d3",
+    "Name": "AddressBookDetail",
+    "ModifiedOnUtc": "\/Date(1674734885000)\/",
+    "Parent": {
+      "UId": "01eb38ee-668a-42f0-999d-c2534f979089",
+      "Name": "BaseGridDetailV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Detail schema: \"Address Books\""
+  }
+}

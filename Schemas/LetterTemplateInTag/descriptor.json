@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "8df1963d-e605-4b91-86f0-1fd08cf43d82",
+    "Name": "LetterTemplateInTag",
+    "ModifiedOnUtc": "\/Date(1671693663000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Letter Template section record tag",
+    "DependsOn": []
+  }
+}

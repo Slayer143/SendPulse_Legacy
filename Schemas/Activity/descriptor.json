@@ -1,0 +1,15 @@
+﻿{
+  "Descriptor": {
+    "UId": "ab95dd6e-16f7-47ac-8ed4-825381858061",
+    "Name": "Activity",
+    "ModifiedOnUtc": "\/Date(1675068974000)\/",
+    "Parent": {
+      "UId": "c449d832-a4cc-4b01-b9d5-8a12c42a9f89",
+      "Name": "Activity"
+    },
+    "ExtendParent": true,
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Activity",
+    "DependsOn": []
+  }
+}

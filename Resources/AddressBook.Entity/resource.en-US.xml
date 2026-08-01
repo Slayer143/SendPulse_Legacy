@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Address Books" />
+			<Item Name="Columns.ActiveEmailsQuantity.Caption" Value="Active Emails Quantity" />
+			<Item Name="Columns.ActivePhonesQuantity.Caption" Value="Active Phones Quantity" />
+			<Item Name="Columns.CreationDate.Caption" Value="Creation Date" />
+			<Item Name="Columns.EmailsQuantity.Caption" Value="Emails Quantity" />
+			<Item Name="Columns.InactiveEmailsQuantity.Caption" Value="Inactive Emails Quantity" />
+			<Item Name="Columns.InctivePhonesQuantity.Caption" Value="Inctive Phones Quantity" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.NewPhonesQuantity.Caption" Value="New Phones Quantity" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.SendPulseId.Caption" Value="ID on Send Pulse" />
+			<Item Name="Columns.Stage.Caption" Value="Stage" />
+			<Item Name="Columns.StatusCode.Caption" Value="Status Code" />
+			<Item Name="Columns.StatusCodeExplain.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

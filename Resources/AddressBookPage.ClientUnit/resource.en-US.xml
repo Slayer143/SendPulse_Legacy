@@ -1,0 +1,14 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Address Books&quot;" />
+			<Item Name="LocalizableStrings.EmailsTabLabelTabCaption.Value" Value="Emails" />
+			<Item Name="LocalizableStrings.AddressBookEmailDetailDetailCaptionOnPage.Value" Value="Address Book Emails" />
+			<Item Name="LocalizableStrings.CreateAddressBookButtonCaption.Value" Value="Create book on SendPulse " />
+			<Item Name="LocalizableStrings.EmailNewsletterDetailDetailCaptionOnPage.Value" Value="Email Newsletters" />
+			<Item Name="LocalizableStrings.UpdateAddressBookButtonCaption.Value" Value="Download book information " />
+			<Item Name="LocalizableStrings.UpdateAddressBookNameButtonCaption.Value" Value="Set book name on SendPulse " />
+		</Items>
+	</Group>
+</Resources>

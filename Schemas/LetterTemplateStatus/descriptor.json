@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "34af8519-26a2-4812-ae22-a1251965f7a0",
+    "Name": "LetterTemplateStatus",
+    "ModifiedOnUtc": "\/Date(1675068644000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Letter Template Status",
+    "DependsOn": []
+  }
+}

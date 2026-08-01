@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Trigger Email Campaigns" />
+			<Item Name="Columns.AddressBookId.Caption" Value="Address Book SendPulse ID" />
+			<Item Name="Columns.AutomationName.Caption" Value="Automation Name" />
+			<Item Name="Columns.ChangedOn.Caption" Value="Changed On SendPulse" />
+			<Item Name="Columns.CreatedOn.Caption" Value="Created On SendPulse" />
+			<Item Name="Columns.EmailConversionsCount.Caption" Value="Email Conversions" />
+			<Item Name="Columns.EmailEndsCount.Caption" Value="Email Ends" />
+			<Item Name="Columns.EmailSendMessagesCount.Caption" Value="Email Messages Send" />
+			<Item Name="Columns.EmailSendMessageTitle.Caption" Value="Send Email Message Title" />
+			<Item Name="Columns.EmailsInQueueCount.Caption" Value="Emails in Queue" />
+			<Item Name="Columns.EmailStartsCount.Caption" Value="Email Starts" />
+			<Item Name="Columns.Id.Caption" Value="SendPulse ID" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.SenderEmail.Caption" Value="Sender Email" />
+			<Item Name="Columns.SenderId.Caption" Value="Sender SendPulse ID" />
+			<Item Name="Columns.SenderName.Caption" Value="Sender Name" />
+			<Item Name="Columns.SentTimeHour.Caption" Value="Sent Time Hour" />
+			<Item Name="Columns.SentTimeMinute.Caption" Value="Sent Time Minute" />
+			<Item Name="Columns.TaskLanguage.Caption" Value="Task Language" />
+			<Item Name="Columns.TriggerEmailCampaignStatus.Caption" Value="Status" />
+			<Item Name="Columns.UTMCampaign.Caption" Value="UTM Campaign" />
+			<Item Name="Columns.UTMContent.Caption" Value="UTM Content" />
+			<Item Name="Columns.UTMMedium.Caption" Value="UTM Medium" />
+			<Item Name="Columns.UTMSource.Caption" Value="UTM Source" />
+			<Item Name="Columns.UTMTerm.Caption" Value="UTM Term" />
+		</Items>
+	</Group>
+</Resources>

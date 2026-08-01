@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "dac4b9e0-96cf-439f-b6c9-9c3db69016d5",
+    "Name": "SendPulseSenderPage",
+    "ModifiedOnUtc": "\/Date(1675165996000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Email Senders\""
+  }
+}

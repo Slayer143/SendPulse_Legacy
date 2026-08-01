@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "44b6b8fb-8339-42af-942b-a3319a3496c5",
+    "Name": "CaseLetterTemplateStatus",
+    "ModifiedOnUtc": "\/Date(1679392869000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Case For Section Letter Templates",
+    "DependsOn": []
+  }
+}

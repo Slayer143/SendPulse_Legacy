@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "1bd36b9d-d86d-4f60-893d-87b452d7cafe",
+    "Name": "AddressBookInTag",
+    "ModifiedOnUtc": "\/Date(1671531087000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Book section record tag",
+    "DependsOn": []
+  }
+}

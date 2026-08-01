@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "929272e8-ad48-4d8e-bade-0c45ea9a4d05",
+    "Name": "TriggerEmailCampaignTag",
+    "ModifiedOnUtc": "\/Date(1675242180000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Trigger Email Campaign section tag",
+    "DependsOn": []
+  }
+}

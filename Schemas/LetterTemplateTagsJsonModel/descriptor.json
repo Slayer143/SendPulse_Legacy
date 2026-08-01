@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "286bc329-0d30-40b9-a945-e3e2b6a2b13c",
+    "Name": "LetterTemplateTagsJsonModel",
+    "ModifiedOnUtc": "\/Date(1671691473000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Letter Template Tags Json Model",
+    "DependsOn": []
+  }
+}

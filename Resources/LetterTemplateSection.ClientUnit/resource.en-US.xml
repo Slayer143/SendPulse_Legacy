@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Letter Templates&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Letter Templates" />
+			<Item Name="LocalizableStrings.GetAllLetterTemplatesCaption.Value" Value="Get all letter templates" />
+			<Item Name="LocalizableStrings.GetMyLetterTemplatesCaption.Value" Value="Get my letter templates" />
+			<Item Name="LocalizableStrings.GetSystemLetterTemplatesCaption.Value" Value="Get system letter templates" />
+		</Items>
+	</Group>
+</Resources>

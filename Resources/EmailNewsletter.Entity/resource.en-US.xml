@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Email Marketing" />
+			<Item Name="Columns.AddressBook.Caption" Value="Address Book" />
+			<Item Name="Columns.AllEmailsQuantity.Caption" Value="All Emails Quantity" />
+			<Item Name="Columns.Attachments.Caption" Value="Attachments" />
+			<Item Name="Columns.CompanyPrice.Caption" Value="Company Price" />
+			<Item Name="Columns.DeliveredTimesQuantity.Caption" Value="Delivered Times" />
+			<Item Name="Columns.EmailNewsletterStatus.Caption" Value="Status" />
+			<Item Name="Columns.ErrorsQuantity.Caption" Value="Errors" />
+			<Item Name="Columns.Goals.Caption" Value="Goals" />
+			<Item Name="Columns.IsSMS.Caption" Value="Is SMS" />
+			<Item Name="Columns.IsViber.Caption" Value="Is Viber" />
+			<Item Name="Columns.LetterTemplate.Caption" Value="Letter Template" />
+			<Item Name="Columns.LinkRedirectsQuantity.Caption" Value="Link Redirects" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.OpeningTimesQuantity.Caption" Value="Opening" />
+			<Item Name="Columns.OverdraftCurrency.Caption" Value="Overdraft Currency" />
+			<Item Name="Columns.OverdraftPrice.Caption" Value="Overdraft Price" />
+			<Item Name="Columns.PaidEmailsQuantity.Caption" Value="Paid Emails Quantity" />
+			<Item Name="Columns.SendDate.Caption" Value="Send Date" />
+			<Item Name="Columns.Sender.Caption" Value="Sender" />
+			<Item Name="Columns.SendPulseId.Caption" Value="ID on SendPulse" />
+			<Item Name="Columns.SentTimesQuantity.Caption" Value="Sent" />
+			<Item Name="Columns.Subject.Caption" Value="Subject" />
+			<Item Name="Columns.TariffEmailsQuantity.Caption" Value="Tariff Emails Quantity" />
+			<Item Name="Columns.UnsubscribedQuantity.Caption" Value="Unsubscribed" />
+		</Items>
+	</Group>
+</Resources>

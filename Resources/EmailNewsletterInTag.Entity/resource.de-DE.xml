@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="E-Mail-Newsletter Abschnitt record tag" />
+			<Item Name="Columns.Entity.Caption" Value="E-Mail-Newsletter" />
+			<Item Name="Columns.Tag.Caption" Value="E-Mail-Newsletter-Abschnitt-Tag" />
+		</Items>
+	</Group>
+</Resources>

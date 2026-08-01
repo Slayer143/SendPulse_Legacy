@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Email Senders&quot;" />
+			<Item Name="LocalizableStrings.CreateSenderButtonCaption.Value" Value="Create Sender on SendPulse" />
+			<Item Name="LocalizableStrings.DeleteSenderButtonCaption.Value" Value="Delete Sender from SendPulse" />
+		</Items>
+	</Group>
+</Resources>

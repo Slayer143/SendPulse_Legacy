@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "229e8d34-3d7b-4015-974e-fef846799a31",
+    "Name": "EmailNewsletterInTag",
+    "ModifiedOnUtc": "\/Date(1671778691000)\/",
+    "Parent": {
+      "UId": "5894a2b0-51d5-419a-82bb-238674634270",
+      "Name": "BaseEntityInTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email Newsletter section record tag",
+    "DependsOn": []
+  }
+}

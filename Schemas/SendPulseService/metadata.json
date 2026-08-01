@@ -1,0 +1,304 @@
+﻿{
+  "MetaData": {
+    "Schema": {
+      "ManagerName": "SourceCodeSchemaManager",
+      "UId": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+      "A2": "SendPulseService",
+      "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e",
+      "B1": [],
+      "B2": [
+        {
+          "UId": "9e25b8f7-c62f-a506-a85e-c09d72ea46a1",
+          "A2": "RequestsTimeoutErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "2d9fb758-d24f-92e2-c257-cd9b0b980c87",
+          "A2": "NoActivationCodeErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "05fa4736-dc27-0d8c-b1ae-5ab1958eabd4",
+          "A2": "AcceptanceErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "09d69aae-fa6a-db4e-4bb5-01c1c31b725f",
+          "A2": "ActivationCodeTimeoutErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "63e20e4e-3c4a-bbbd-5de3-f46192c785c2",
+          "A2": "EmailAddressDoesNotExistsErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "60d2539a-43ed-aa9d-43f5-b3d24e75b597",
+          "A2": "EmailAddressIsNotPovidedErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "dac78f06-c399-521c-0144-236e7dca10dd",
+          "A2": "EmailWritingErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "af772596-7bd3-63fb-4f37-c69bbc329c31",
+          "A2": "UserEmailLimitsErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "e5327a1c-0d09-0088-a564-db5dae14f0b1",
+          "A2": "EmailAddressIsInBlacklistErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "d9d214b1-4080-d236-4995-be9377408884",
+          "A2": "UserEmailAddressIsNotProvidedErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "fab3b389-dd63-db35-5ad0-0e4eaf41b467",
+          "A2": "EmailAddressIsUsedErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "468c1cb0-d016-e320-1bc3-4a71e5917b14",
+          "A2": "NoSenderNameErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "78503442-daf4-f7b8-bd9f-c8e3e233cbdf",
+          "A2": "CompanyNotFoundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "b82824c8-8456-e8a0-818e-c0087cc29601",
+          "A2": "UnsupportedActionErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "56a23588-27bf-74b3-1842-0eea8c726eea",
+          "A2": "DateFormatErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "a8f87725-7e86-b729-2ba0-cfd7ccb255d2",
+          "A2": "CompaniesLimitErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "3dc66aab-e339-e271-b91e-48bc36e54065",
+          "A2": "NoAddressBookIdErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "69c71b00-cfba-7501-4ac1-6a6dd976f5c2",
+          "A2": "NoMailContentErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "9ca0f770-0adf-b9d4-d541-c7f5fdfc25ea",
+          "A2": "NoMailSubjectErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "750f72f7-1241-f32e-6792-7810ca55013c",
+          "A2": "CooldownErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "921aff21-d201-a6d3-bf10-2105589a53e2",
+          "A2": "PaymentErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "25e910d0-0ba0-b81f-6768-476411ca666f",
+          "A2": "SenderNotFOundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "8b86980d-7acb-92cb-722f-146628450d36",
+          "A2": "EmailOrAddressNotFoundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "dfd46fde-1250-0a11-30a3-2efdeeb82a15",
+          "A2": "CampaignNotFoundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "d6b5e7e2-93fb-8b72-2e99-8c78a5bdae5d",
+          "A2": "SMTPUserErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "642e6e10-878a-a8b7-2647-beb09a4c0a94",
+          "A2": "NoEmailsInAddressBookErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "fcf6424e-79b1-669f-550e-db37c07e5454",
+          "A2": "AddressBookNotFoundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "85ba536a-fad3-f391-00c8-7c9ed4f1a5de",
+          "A2": "EmptyAddressBookErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "9af00e09-004a-05a5-93ac-a249b5065995",
+          "A2": "AddressBookAlreadyExistsErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "6a2af5bb-9b83-d5e2-863f-0e8dfcb46e7a",
+          "A2": "NoAddressBookNameErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "97c359ae-aadb-2ade-204e-3f513e424ce3",
+          "A2": "EmailTypeErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "ddcf01bc-c733-bb9e-89ac-33064407dd76",
+          "A2": "NoEmailOnActivationErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "ee057924-ae94-b08d-9ebe-daa19007f0e9",
+          "A2": "MailServicesUsingErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "4c31d3ac-9c2a-edcf-16e5-3231fe3bb2de",
+          "A2": "EmailAlreadyExistsErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "e0ef5dbe-8e6a-a03e-6962-01e8552ee357",
+          "A2": "EmailNotFoundErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "010b1895-69ed-b182-1124-441285dbb58b",
+          "A2": "EmailIdErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "579f151e-cd1d-d2da-918c-cc89823fb2dc",
+          "A2": "EmailContentErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "c8b86690-619a-3c23-1f52-7e07ca17653a",
+          "A2": "RecipientsErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "8413dc17-b07c-f74b-7b64-ab434bcef3fc",
+          "A2": "EmailErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "c0712bb3-e41a-2c26-3baa-66c5821f4bab",
+          "A2": "DataErrorResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        },
+        {
+          "UId": "0713cd57-3feb-143c-d391-13bd9116425c",
+          "A2": "SuccesResponse",
+          "A3": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A4": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+          "A5": "cc210e91-f0af-4b28-9490-35e03bb9c08e"
+        }
+      ],
+      "B3": [],
+      "B6": "4e4b6967-e1ed-a55d-262c-8f13ec6be7a8",
+      "B8": "8.0.4.1870",
+      "HD1": "50e3acc0-26fc-4237-a095-849a1d534bd3"
+    }
+  }
+}

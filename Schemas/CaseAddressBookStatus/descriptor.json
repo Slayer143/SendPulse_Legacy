@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "85152ab7-b196-4b61-80fe-85765bcfd603",
+    "Name": "CaseAddressBookStatus",
+    "ModifiedOnUtc": "\/Date(1675068341000)\/",
+    "ManagerName": "DcmSchemaManager",
+    "Caption": "Case_AddressBook_Status",
+    "DependsOn": []
+  }
+}

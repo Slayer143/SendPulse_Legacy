@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Columns.AddressBook.Caption" Value="Address Books" />
+			<Item Name="Columns.EmailNewsletter.Caption" Value="Email Marketing" />
+			<Item Name="Columns.LetterTemplate.Caption" Value="Letter Templates" />
+		</Items>
+	</Group>
+</Resources>

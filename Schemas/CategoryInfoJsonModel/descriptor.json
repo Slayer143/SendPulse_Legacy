@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "15b6f37f-94a5-4333-9e7c-5a2508563f0b",
+    "Name": "CategoryInfoJsonModel",
+    "ModifiedOnUtc": "\/Date(1671691487000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Category Info Json Model",
+    "DependsOn": []
+  }
+}

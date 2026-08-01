@@ -1,0 +1,9 @@
+﻿{
+  "Descriptor": {
+    "UId": "a3b227c9-2fd6-4532-9b58-7e9be5d6e4e1",
+    "Name": "SendPulseService",
+    "ModifiedOnUtc": "\/Date(1678080179000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Send Pulse Service"
+  }
+}

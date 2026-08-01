@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "178a15da-9701-411f-aebd-0a7bf0dce46c",
+    "Name": "SendPulseSenderTag",
+    "ModifiedOnUtc": "\/Date(1675150005000)\/",
+    "Parent": {
+      "UId": "9e3f203c-e905-4de5-9468-335b193f2439",
+      "Name": "BaseTag"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Send Pulse Sender section tag",
+    "DependsOn": []
+  }
+}

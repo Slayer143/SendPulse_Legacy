@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "38903ec6-7bf8-4ed7-9c57-5c8764866b94",
+    "Name": "AddressBook",
+    "ModifiedOnUtc": "\/Date(1680369746000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Books"
+  }
+}

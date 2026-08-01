@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "f6e879c8-ba51-4f7c-90ad-8a7b98ef6ea1",
+    "Name": "TriggerEmailCampaignPage",
+    "ModifiedOnUtc": "\/Date(1675243199000)\/",
+    "Parent": {
+      "UId": "d62293c0-7f14-44b1-b547-735fb40499cd",
+      "Name": "BaseModulePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Edit page: \"Trigger Email Campaigns\""
+  }
+}

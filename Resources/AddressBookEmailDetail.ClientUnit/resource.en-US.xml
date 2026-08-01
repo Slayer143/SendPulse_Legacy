@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Detail schema: &quot;Address Book Email&quot;" />
+			<Item Name="LocalizableStrings.AddFromContactsButtonCaption.Value" Value="Add new record from contacts" />
+			<Item Name="LocalizableStrings.AddFromGroupOfContactButtonCaption.Value" Value="Add new record using contacts` groups" />
+			<Item Name="LocalizableStrings.BasicAddLogicButtonCaption.Value" Value="Add new record" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Address Book Email" />
+			<Item Name="LocalizableStrings.CreateAddressBookEmailsButtonCaption.Value" Value="Add emails on SendPulse" />
+			<Item Name="LocalizableStrings.GetEmailsStatisticsButtonCaption.Value" Value="Get emails statistics" />
+			<Item Name="LocalizableStrings.IsAddFromContactEnabledCheckboxCaption.Value" Value="Lookup mode" />
+			<Item Name="LocalizableStrings.UpdateAddressBookEmailsButtonCaption.Value" Value="Download emails" />
+		</Items>
+	</Group>
+</Resources>

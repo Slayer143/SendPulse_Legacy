@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Send Pulse Sender in Folder" />
+			<Item Name="Columns.Folder.Caption" Value="Send Pulse Sender folder" />
+			<Item Name="Columns.SendPulseSender.Caption" Value="Send Pulse Sender" />
+		</Items>
+	</Group>
+</Resources>

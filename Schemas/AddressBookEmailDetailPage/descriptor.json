@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "419eddec-c949-4052-a12d-0853bfd7b65c",
+    "Name": "AddressBookEmailDetailPage",
+    "ModifiedOnUtc": "\/Date(1675845913000)\/",
+    "Parent": {
+      "UId": "d3cc497c-f286-4f13-99c1-751c468733c0",
+      "Name": "BasePageV2"
+    },
+    "ManagerName": "ClientUnitSchemaManager",
+    "Caption": "Card schema: \"Address Book Email\""
+  }
+}

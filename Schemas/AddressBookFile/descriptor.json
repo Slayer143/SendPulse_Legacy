@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "d8c5fc55-e839-4290-ab01-3865ca5b6675",
+    "Name": "AddressBookFile",
+    "ModifiedOnUtc": "\/Date(1671531066000)\/",
+    "Parent": {
+      "UId": "556c5867-60a7-4456-aae1-a57a122bef70",
+      "Name": "File"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Book attachment",
+    "DependsOn": []
+  }
+}

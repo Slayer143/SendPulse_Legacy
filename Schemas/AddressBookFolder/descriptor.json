@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "774b8d41-61df-4624-893b-ef9b382ea65a",
+    "Name": "AddressBookFolder",
+    "ModifiedOnUtc": "\/Date(1671531072000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Book folder",
+    "DependsOn": []
+  }
+}

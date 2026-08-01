@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "6712db57-405e-47c5-86aa-ea4b2696b98b",
+    "Name": "SendPulseSenderFolder",
+    "ModifiedOnUtc": "\/Date(1675149994000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Send Pulse Sender folder",
+    "DependsOn": []
+  }
+}

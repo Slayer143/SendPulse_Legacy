@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "2d6a3d72-1bca-4275-806d-2a55086e13e7",
+    "Name": "EmailNewsletterStatus",
+    "ModifiedOnUtc": "\/Date(1671778254000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email Newsletter Status",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "b8b1aadd-44dc-436c-91c4-687abe3ea009",
+    "Name": "EmailNewsletterFolder",
+    "ModifiedOnUtc": "\/Date(1671778675000)\/",
+    "Parent": {
+      "UId": "d602bf96-d029-4b07-9755-63c8f5cb5ed5",
+      "Name": "BaseFolder"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Email Newsletter folder",
+    "DependsOn": []
+  }
+}

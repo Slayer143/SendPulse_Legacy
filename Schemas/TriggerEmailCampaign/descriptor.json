@@ -1,0 +1,13 @@
+﻿{
+  "Descriptor": {
+    "UId": "0f859d74-45f8-4d71-b20a-9f796e1d8020",
+    "Name": "TriggerEmailCampaign",
+    "ModifiedOnUtc": "\/Date(1680369679000)\/",
+    "Parent": {
+      "UId": "1bab9dcf-17d5-49f8-9536-8e0064f1dce0",
+      "Name": "BaseEntity"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Trigger Email Campaigns"
+  }
+}

@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="E-Mail-Newsletter im Ordner" />
+			<Item Name="Columns.Folder.Caption" Value="E-Mail-Newsletter-Ordner" />
+			<Item Name="Columns.EmailNewsletter.Caption" Value="E-Mail-Newsletter" />
+		</Items>
+	</Group>
+</Resources>

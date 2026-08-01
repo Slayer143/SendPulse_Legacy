@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Letter Template Category" />
+			<Item Name="Columns.Code.Caption" Value="Code" />
+			<Item Name="Columns.FullDescription.Caption" Value="Full Description" />
+			<Item Name="Columns.MetaDescription.Caption" Value="Meta Description" />
+			<Item Name="Columns.SendPulseId.Caption" Value="ID on SendPulse" />
+		</Items>
+	</Group>
+</Resources>

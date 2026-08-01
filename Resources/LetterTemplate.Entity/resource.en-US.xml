@@ -1,0 +1,21 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Letter Templates" />
+			<Item Name="Columns.CreationDate.Caption" Value="Creation Date" />
+			<Item Name="Columns.FullDescription.Caption" Value="Full Description" />
+			<Item Name="Columns.Language.Caption" Value="Language" />
+			<Item Name="Columns.LetterTemplateCategory.Caption" Value="Category" />
+			<Item Name="Columns.Name.Caption" Value="Name" />
+			<Item Name="Columns.NameSlug.Caption" Value="Name Slug" />
+			<Item Name="Columns.Notes.Caption" Value="Notes" />
+			<Item Name="Columns.Owner.Caption" Value="Owner" />
+			<Item Name="Columns.Preview.Caption" Value="Preview" />
+			<Item Name="Columns.RealSendPulseId.Caption" Value="Real ID on SendPulse" />
+			<Item Name="Columns.SendPulseId.Caption" Value="ID on SendPulse" />
+			<Item Name="Columns.GKIsStructure.Caption" Value="Is Structure" />
+			<Item Name="Columns.Status.Caption" Value="Status" />
+		</Items>
+	</Group>
+</Resources>

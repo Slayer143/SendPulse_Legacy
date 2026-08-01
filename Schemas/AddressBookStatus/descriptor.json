@@ -1,0 +1,14 @@
+﻿{
+  "Descriptor": {
+    "UId": "442faee0-287c-4f31-bcf3-f36597d6e714",
+    "Name": "AddressBookStatus",
+    "ModifiedOnUtc": "\/Date(1675066819000)\/",
+    "Parent": {
+      "UId": "11ab4bcb-9b23-4b6d-9c86-520fae925d75",
+      "Name": "BaseLookup"
+    },
+    "ManagerName": "EntitySchemaManager",
+    "Caption": "Address Book Status",
+    "DependsOn": []
+  }
+}

@@ -1,0 +1,40 @@
+﻿{
+  "PackageData": [
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "1f754675-ee7f-4fd4-96bf-1ca939621e33"
+        },
+        {
+          "SchemaColumnUId": "e9599c4d-2719-ba24-de4c-f62f36db8bb2",
+          "Value": 1
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "32c14538-964e-41db-a27b-5949f7c7ef4f"
+        },
+        {
+          "SchemaColumnUId": "e9599c4d-2719-ba24-de4c-f62f36db8bb2",
+          "Value": 2
+        }
+      ]
+    },
+    {
+      "Row": [
+        {
+          "SchemaColumnUId": "ae0e45ca-c495-4fe7-a39d-3ab7278e1617",
+          "Value": "95a02341-981a-4ae6-85e2-e894ddb6e17c"
+        },
+        {
+          "SchemaColumnUId": "e9599c4d-2719-ba24-de4c-f62f36db8bb2",
+          "Value": 0
+        }
+      ]
+    }
+  ]
+}

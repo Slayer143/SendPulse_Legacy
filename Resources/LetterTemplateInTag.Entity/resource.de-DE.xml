@@ -1,0 +1,10 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="de-DE">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Briefvorlage Abschnitt record tag" />
+			<Item Name="Columns.Entity.Caption" Value="Briefvorlage" />
+			<Item Name="Columns.Tag.Caption" Value="Briefvorlage Abschnitt Tag" />
+		</Items>
+	</Group>
+</Resources>

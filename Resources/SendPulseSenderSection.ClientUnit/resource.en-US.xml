@@ -1,0 +1,12 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Section schema: &quot;Email Senders&quot;" />
+			<Item Name="LocalizableStrings.Caption.Value" Value="Email Senders" />
+			<Item Name="LocalizableStrings.CreateSenderButtonCaption.Value" Value="Create Sender on SendPulse" />
+			<Item Name="LocalizableStrings.DeleteSenderButtonCaption.Value" Value="Delete Sender from SendPulse" />
+			<Item Name="LocalizableStrings.GetSendersButtonCaption.Value" Value="Get Senders" />
+		</Items>
+	</Group>
+</Resources>

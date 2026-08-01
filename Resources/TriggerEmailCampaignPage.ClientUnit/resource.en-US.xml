@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Resources Culture="en-US">
+	<Group Type="String">
+		<Items>
+			<Item Name="Caption" Value="Edit page: &quot;Trigger Email Campaigns&quot;" />
+			<Item Name="LocalizableStrings.StatisticsInformationTabLabelTabCaption.Value" Value="Statistics Information" />
+		</Items>
+	</Group>
+</Resources>

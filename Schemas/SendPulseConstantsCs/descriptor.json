@@ -1,0 +1,10 @@
+﻿{
+  "Descriptor": {
+    "UId": "3b2085dc-8bcb-49ff-b77b-5a3fc8a43e7a",
+    "Name": "SendPulseConstantsCs",
+    "ModifiedOnUtc": "\/Date(1671518842000)\/",
+    "ManagerName": "SourceCodeSchemaManager",
+    "Caption": "Send Pulse Constants Cs",
+    "DependsOn": []
+  }
+}
